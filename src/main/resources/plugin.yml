@@ -1,9 +1,9 @@
 name: Guardian
-version: '1.0.0'
+version: '1.0.1'
 main: de.emilio.guardian.Main
 api-version: '1.21'
-author: Enox Studio
-website: https://enox-studio.de
+author: NERLIX Studio
+website: https://nerlix-studio.de
 description: Report system with GUI, YAML storage and admin tools.
 commands:
   report:
